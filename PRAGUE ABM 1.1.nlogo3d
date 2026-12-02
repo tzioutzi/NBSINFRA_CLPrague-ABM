@@ -565,7 +565,7 @@ to assess-vegetation
    if ideal_veg > 0 ;; set a standard ideal_veg for this type of city
      [set flora (veg_cover - ideal_veg) / ideal_veg] ;
 
-   let sfi_perf (sfi - ideal_sfi / ideal_sfi)
+   let sfi_perf ((sfi - ideal_sfi) / ideal_sfi)
    set vegetation flora + sfi_perf
 
 end
